@@ -14,14 +14,14 @@ x install ctx
 
 ## Code insight
 
-Total: **1,124,592** lines of code across **3368** files in the top 5 languages.
+Total: **1,144,946** lines of code across **3398** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 928,269 | 6,193 | 58,684 | 2830 |
+| Rust | 948,439 | 6,624 | 59,976 | 2859 |
 | JavaScript | 45,660 | 248 | 1,944 | 159 |
-| Python | 45,229 | 351 | 4,690 | 148 |
-| Sh | 26,922 | 427 | 2,245 | 133 |
+| Python | 45,287 | 351 | 4,695 | 148 |
+| Sh | 27,011 | 431 | 2,250 | 134 |
 | TypeScript | 21,348 | 109 | 1,650 | 98 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **1,124,592** lines of code across **3368** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.5.0` (2026-11-21)
-- **Last commit**: 2026-11-21
+- **Last commit**: 2026-12-02
 - **Assets in release**: 21
 
 ## Popularity
 
-- **Stars**: 1,197 · **Forks**: 83 · **Open issues**: 233 · **Contributors**: 26
+- **Stars**: 1,209 · **Forks**: 84 · **Open issues**: 236 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 77 · **Merged PRs**: 913 · **Open PRs**: 7 · **Closed issues**: 218 · **Open issues**: 15 · **Commits**: 3819
+- **Releases**: 77 · **Merged PRs**: 940 · **Open PRs**: 3 · **Closed issues**: 231 · **Open issues**: 5 · **Commits**: 4004
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 48 | 7 | 13 | 15 | 48 |
-| last60d | 2026-10-02 | 7 | 64 | 7 | 32 | 15 | 94 |
-| 90d | 2026-09-02 | 44 | 226 | 7 | 86 | 15 | 208 |
-| last180d | 2026-06-04 | 77 | 913 | 7 | 215 | 15 | 3061 |
-| 360d | 2025-12-06 | 77 | 913 | 7 | 218 | 15 | 3061 |
-| last720d | 2024-12-11 | 77 | 913 | 7 | 218 | 15 | 3819 |
+| 30d | 2026-11-02 | 3 | 74 | 3 | 25 | 5 | 190 |
+| last60d | 2026-10-03 | 5 | 91 | 3 | 45 | 5 | 236 |
+| 90d | 2026-09-03 | 43 | 242 | 3 | 98 | 5 | 350 |
+| last180d | 2026-06-05 | 77 | 940 | 3 | 228 | 5 | 3203 |
+| 360d | 2025-12-07 | 77 | 940 | 3 | 231 | 5 | 3203 |
+| last720d | 2024-12-12 | 77 | 940 | 3 | 231 | 5 | 4004 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:18:13Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:58:40Z._
