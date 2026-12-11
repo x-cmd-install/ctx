@@ -38,22 +38,22 @@ Total: **1,150,177** lines of code across **3409** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,219 · **Forks**: 84 · **Open issues**: 242 · **Contributors**: 30
+- **Stars**: 1,220 · **Forks**: 84 · **Open issues**: 243 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 963 · **Open PRs**: 0 · **Closed issues**: 238 · **Open issues**: 4 · **Commits**: 4063
+- **Releases**: 79 · **Merged PRs**: 963 · **Open PRs**: 0 · **Closed issues**: 238 · **Open issues**: 5 · **Commits**: 4063
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 76 | 0 | 26 | 3 | 226 |
-| last60d | 2026-10-11 | 6 | 111 | 0 | 46 | 4 | 273 |
-| 90d | 2026-09-11 | 41 | 220 | 0 | 92 | 4 | 371 |
-| last180d | 2026-06-13 | 79 | 963 | 0 | 234 | 4 | 3240 |
-| 360d | 2025-12-15 | 79 | 963 | 0 | 238 | 4 | 3240 |
-| last720d | 2024-12-20 | 79 | 963 | 0 | 238 | 4 | 4063 |
+| 30d | 2026-11-11 | 3 | 76 | 0 | 26 | 4 | 226 |
+| last60d | 2026-10-12 | 6 | 111 | 0 | 46 | 5 | 273 |
+| 90d | 2026-09-12 | 41 | 214 | 0 | 86 | 5 | 371 |
+| last180d | 2026-06-14 | 79 | 963 | 0 | 234 | 5 | 3240 |
+| 360d | 2025-12-16 | 79 | 963 | 0 | 238 | 5 | 3240 |
+| last720d | 2024-12-21 | 79 | 963 | 0 | 238 | 5 | 4063 |
 
 ## Release assets
 
@@ -81,10 +81,6 @@ Total: **1,150,177** lines of code across **3409** files in the top 5 languages.
 | [ctx-windows-x64.exe.third-party-notices.txt](https://github.com/ctxrs/ctx/releases/download/v2.7.0/ctx-windows-x64.exe.third-party-notices.txt) | 1.4 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/ctxrs/ctx/releases/download/v2.7.0/SHA256SUMS) | 1.9 KiB | `other` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/ctx). **2** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ctx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +90,4 @@ Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T13:54:55Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:27:41Z._
