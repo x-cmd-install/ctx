@@ -48,12 +48,12 @@ Total: **1,150,177** lines of code across **3409** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 76 | 0 | 26 | 4 | 226 |
-| last60d | 2026-10-12 | 6 | 111 | 0 | 46 | 5 | 273 |
-| 90d | 2026-09-12 | 41 | 214 | 0 | 86 | 5 | 371 |
-| last180d | 2026-06-14 | 79 | 963 | 0 | 234 | 5 | 3240 |
-| 360d | 2025-12-16 | 79 | 963 | 0 | 238 | 5 | 3240 |
-| last720d | 2024-12-21 | 79 | 963 | 0 | 238 | 5 | 4063 |
+| 30d | 2026-11-12 | 3 | 76 | 0 | 26 | 4 | 226 |
+| last60d | 2026-10-13 | 6 | 111 | 0 | 46 | 5 | 273 |
+| 90d | 2026-09-13 | 41 | 213 | 0 | 86 | 5 | 371 |
+| last180d | 2026-06-15 | 79 | 963 | 0 | 234 | 5 | 3240 |
+| 360d | 2025-12-17 | 79 | 963 | 0 | 238 | 5 | 3240 |
+| last720d | 2024-12-22 | 79 | 963 | 0 | 238 | 5 | 4063 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:27:41Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:18:17Z._
