@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 192079480,
       "digest": "sha256:ecd5db49af229bb81c0e9ecafe115c34279daa63cb52a0eb5ef7d2b7f315b46c",
-      "download_count": 22,
+      "download_count": 25,
       "created_at": "2026-12-13T14:41:24Z",
       "updated_at": "2026-12-13T14:41:33Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-linux-aarch64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 202559696,
       "digest": "sha256:3fe550ca87c4f1a44bcae503d849886e44a1c80da6603230dfc2f78744890ce1",
-      "download_count": 56,
+      "download_count": 65,
       "created_at": "2026-12-13T14:41:24Z",
       "updated_at": "2026-12-13T14:41:33Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-linux-x64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 191443728,
       "digest": "sha256:2051dccd3942dff1c29cf0e1054c64c029182c69df42903393a817630b5967af",
-      "download_count": 44,
+      "download_count": 45,
       "created_at": "2026-12-13T14:41:25Z",
       "updated_at": "2026-12-13T14:41:36Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-macos-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 8606498,
       "digest": "sha256:d59280037cf71b3ad7f6c4c2a28b52ecd09bdc83943f18d5bc8fc39bcdc8a76c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-13T14:41:29Z",
       "updated_at": "2026-12-13T14:41:30Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-onnxruntime-linux-x64.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 5940650,
       "digest": "sha256:7fc0ed292117a84373268fd68e4c7f1dbdcb06fa5057c7ce44579b918dbe36c3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T14:41:32Z",
       "updated_at": "2026-12-13T14:41:33Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-onnxruntime-windows-x64.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 1901,
       "digest": "sha256:307f47a87ab9d51269f181b27842a20731713aaea0383cb7bcf162fc4d5363ab",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-13T14:41:24Z",
       "updated_at": "2026-12-13T14:41:24Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/SHA256SUMS"
