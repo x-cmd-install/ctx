@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 192079480,
       "digest": "sha256:ecd5db49af229bb81c0e9ecafe115c34279daa63cb52a0eb5ef7d2b7f315b46c",
-      "download_count": 28,
+      "download_count": 38,
       "created_at": "2026-12-13T14:41:24Z",
       "updated_at": "2026-12-13T14:41:33Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-linux-aarch64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 202559696,
       "digest": "sha256:3fe550ca87c4f1a44bcae503d849886e44a1c80da6603230dfc2f78744890ce1",
-      "download_count": 72,
+      "download_count": 81,
       "created_at": "2026-12-13T14:41:24Z",
       "updated_at": "2026-12-13T14:41:33Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-linux-x64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 191443728,
       "digest": "sha256:2051dccd3942dff1c29cf0e1054c64c029182c69df42903393a817630b5967af",
-      "download_count": 49,
+      "download_count": 58,
       "created_at": "2026-12-13T14:41:25Z",
       "updated_at": "2026-12-13T14:41:36Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-macos-arm64"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 218981608,
       "digest": "sha256:f8ce9c20a551bd65127fff5f986eb439b5893eaabef26688fa7aa2e4b620fe19",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-13T14:41:33Z",
       "updated_at": "2026-12-13T14:41:40Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-windows-x64.exe"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 1901,
       "digest": "sha256:307f47a87ab9d51269f181b27842a20731713aaea0383cb7bcf162fc4d5363ab",
-      "download_count": 36,
+      "download_count": 42,
       "created_at": "2026-12-13T14:41:24Z",
       "updated_at": "2026-12-13T14:41:24Z",
       "browser_download_url": "https://github.com/ctxrs/ctx/releases/download/v2.7.1/SHA256SUMS"
