@@ -77,3 +77,27 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-3.0-or-later
+- repo: vaur
+  srcname: ctx
+  binname: ctx
+  visiblename: ctx
+  version: 0.1.20
+  origversion: 0.1.20-1
+  status: newest
+  summary: Multi-environment context switcher for cloud, Kubernetes, VPN, and SSH tunnels
+  maintainers:
+    - bbj@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: ctx-bin
+  binname: ctx-bin
+  visiblename: ctx-bin
+  version: 0.1.20
+  origversion: 0.1.20-1
+  status: newest
+  summary: Multi-environment context switcher for cloud, Kubernetes, VPN, and SSH tunnels
+  maintainers:
+    - bbj@aur
+  licenses:
+    - MIT
