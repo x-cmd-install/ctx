@@ -38,7 +38,7 @@ Total: **1,155,027** lines of code across **3420** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,225 · **Forks**: 86 · **Open issues**: 247 · **Contributors**: 29
+- **Stars**: 1,227 · **Forks**: 87 · **Open issues**: 247 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,155,027** lines of code across **3420** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 54 | 5 | 20 | 3 | 179 |
-| last60d | 2026-10-25 | 7 | 104 | 5 | 47 | 5 | 266 |
-| 90d | 2026-09-25 | 26 | 151 | 5 | 71 | 5 | 306 |
-| last180d | 2026-06-27 | 80 | 968 | 5 | 236 | 5 | 3224 |
-| 360d | 2025-12-29 | 80 | 968 | 5 | 242 | 5 | 3245 |
-| last720d | 2025-01-03 | 80 | 968 | 5 | 242 | 5 | 4075 |
+| 30d | 2026-11-25 | 3 | 52 | 5 | 18 | 3 | 179 |
+| last60d | 2026-10-26 | 6 | 104 | 5 | 44 | 5 | 266 |
+| 90d | 2026-09-26 | 25 | 150 | 5 | 69 | 5 | 306 |
+| last180d | 2026-06-28 | 80 | 968 | 5 | 236 | 5 | 3224 |
+| 360d | 2025-12-30 | 80 | 968 | 5 | 242 | 5 | 3245 |
+| last720d | 2025-01-04 | 80 | 968 | 5 | 242 | 5 | 4075 |
 
 ## Release assets
 
@@ -81,10 +81,6 @@ Total: **1,155,027** lines of code across **3420** files in the top 5 languages.
 | [ctx-windows-x64.exe.third-party-notices.txt](https://github.com/ctxrs/ctx/releases/download/v2.7.1/ctx-windows-x64.exe.third-party-notices.txt) | 1.4 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/ctxrs/ctx/releases/download/v2.7.1/SHA256SUMS) | 1.9 KiB | `other` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/ctx). **4** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ctx` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +90,4 @@ Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:33:47Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:21:20Z._
