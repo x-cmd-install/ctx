@@ -38,22 +38,22 @@ Total: **1,155,027** lines of code across **3420** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,231 · **Forks**: 88 · **Open issues**: 249 · **Contributors**: 30
+- **Stars**: 1,230 · **Forks**: 88 · **Open issues**: 251 · **Contributors**: 30
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 969 · **Open PRs**: 6 · **Closed issues**: 242 · **Open issues**: 7 · **Commits**: 4075
+- **Releases**: 80 · **Merged PRs**: 969 · **Open PRs**: 6 · **Closed issues**: 242 · **Open issues**: 9 · **Commits**: 4075
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 26 | 6 | 8 | 5 | 29 |
-| last60d | 2026-11-02 | 6 | 103 | 6 | 36 | 7 | 248 |
-| 90d | 2026-10-03 | 8 | 120 | 6 | 56 | 7 | 280 |
-| last180d | 2026-07-05 | 63 | 933 | 6 | 232 | 7 | 3097 |
-| 360d | 2026-01-06 | 80 | 969 | 6 | 242 | 7 | 3246 |
-| last720d | 2025-01-11 | 80 | 969 | 6 | 242 | 7 | 4075 |
+| 30d | 2026-12-03 | 2 | 23 | 6 | 8 | 7 | 29 |
+| last60d | 2026-11-03 | 6 | 95 | 6 | 36 | 9 | 248 |
+| 90d | 2026-10-04 | 8 | 120 | 6 | 56 | 9 | 280 |
+| last180d | 2026-07-06 | 63 | 918 | 6 | 230 | 9 | 3097 |
+| 360d | 2026-01-07 | 80 | 969 | 6 | 242 | 9 | 3246 |
+| last720d | 2025-01-12 | 80 | 969 | 6 | 242 | 9 | 4075 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for ctx lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:03:53Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:33:54Z._
